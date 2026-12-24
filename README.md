@@ -51,14 +51,18 @@ Ethical OSINT & reconnaissance tools:
 
 ---
 
-## 📚 Academic & Research Presence
+## 📚 Academic, Research & Social Presence
 
-- 🌐 Academic Portfolio: [Hazm-Almoallem.github.io](https://hazm-almoallem.github.io)
-- 🆔 ORCID: [0009-0006-7872-7594](https://orcid.org/0009-0006-7872-7594)
-- 🔬 ResearchGate: [Hazm-Almoallem](https://www.researchgate.net/profile/Hazm-Almoallem)
-- 📄 SSRN: [Author 13145908](https://ssrn.com/author=13145908)
-- ✍️ Medium: [@halmoallem33](https://medium.com/@halmoallem33)
-- 💼 LinkedIn: [in/hazm-almoallem-cs](https://www.linkedin.com/in/hazm-almoallem-cs)
+- 🌐 **Academic Portfolio:** [hazm-almoallem.github.io](https://hazm-almoallem.github.io)
+- 🆔 **ORCID:** [0009-0006-7872-7594](https://orcid.org/0009-0006-7872-7594)
+- 🎓 **Google Scholar:** [Hazm Almoallem](https://scholar.google.com/citations?user=psqrd2oAAAAJ)
+- 🔬 **ResearchGate:** [Hazm-Almoallem](https://www.researchgate.net/profile/Hazm-Almoallem)
+- 🧪 **OSF:** [osf.io/ne2pz](https://osf.io/ne2pz/)
+- 📄 **SSRN:** [Author 13145908](https://ssrn.com/author=13145908)
+- 💼 **LinkedIn:** [in/hazm-almoallem-cs](https://www.linkedin.com/in/hazm-almoallem-cs)
+- ✍️ **Medium:** [@halmoallem33](https://medium.com/@halmoallem33)
+- 📰 **Al Maqala:** [@Hazm%4033](https://almaqala.blog/@Hazm%4033)
+- 🐙 **GitHub:** [@Hazm-Almoallem](https://github.com/Hazm-Almoallem)
 
 ---
 
